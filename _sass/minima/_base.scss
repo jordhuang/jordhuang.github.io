@@ -40,6 +40,10 @@ ul, ol, dl, figure,
   margin-bottom: $spacing-unit / 2;
 }
 
+p {
+  margin-bottom: 1em;
+}
+
 
 
 /**
@@ -94,7 +98,7 @@ li {
  * Headings
  */
 h1, h2, h3, h4, h5, h6 {
-  font-weight: $base-font-weight;
+  font-weight: 600;
 }
 
 
@@ -103,16 +107,19 @@ h1, h2, h3, h4, h5, h6 {
  * Links
  */
 a {
-  color: $brand-color;
-  text-decoration: none;
+  color: $text-color;
+  text-decoration: underline;
+  text-decoration-color: $text-color;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
 
   &:visited {
-    color: darken($brand-color, 15%);
+    color: $text-color;
   }
 
   &:hover {
     color: $text-color;
-    text-decoration: underline;
+    text-decoration-color: $text-color;
   }
 
   .social-media-list &:hover {
@@ -121,6 +128,18 @@ a {
     .username {
       text-decoration: underline;
     }
+  }
+}
+
+// Header links (site title and nav) keep their original look
+.site-header a {
+  text-decoration: none;
+  text-decoration-thickness: auto;
+  text-underline-offset: auto;
+
+  &:hover {
+    text-decoration: underline;
+    text-decoration-color: currentColor;
   }
 }
 

@@ -32,6 +32,11 @@ header_pages:
   - welcome_to_the_nhk.markdown
 future: true
 
+# Footnote back-links: a plain up arrow instead of the default return arrow,
+# which many browsers draw as a blue emoji
+kramdown:
+  footnote_backlink: "&#8593;"
+
 # Build settings
 theme: minima
 plugins:

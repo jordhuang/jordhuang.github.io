@@ -182,7 +182,7 @@ The anime ends with Misaki presenting Satou with a new contract. It states they 
 </figure>
 </center>
 
-### Epilogue
+## Epilogue
 
 I am now reminded of the term that I could not recall when describing my experience under the bicycle rack during the torrenting rain: *mono no aware*. I have grown since the first time I watched Welcome to the N.H.K. My deep appreciation for this, however, is not without a sense of sadness at what has also been lost. 
 
@@ -195,7 +195,7 @@ I have one final suggestion for those interested in hearing the haunting, anxiou
 </figure>
 </center>
 
-### What Does Tatsuhiko Takimoto Say?
+## What Does Tatsuhiko Takimoto Say?
 
 I have always wondered what Takimoto had intended to convey and how it reflected himself. He has a website[^4] where he sometimes posts updates on. I recently stumbled upon a trove of old blog posts, which I found illuminating. 
 
@@ -284,6 +284,8 @@ He notes, however, that there was something that he wanted to say in the story b
 >What I wanted to write about was not human weakness. No matter how weak and lost energy a person may be in the tangled labyrinth of their mind, they can always find their way out and get back to themselves.
 >
 >By writing down this conviction that I wasn't able to express in the story, I have now completed my "Welcome to the NHK!"
+
+## Footnotes
 
 [^1]: https://web.archive.org/web/20180828013840/https://tatsuhikotakimoto.com/2018/04/24/youtuber_melon/
 [^2]: Interestingly, this seems to be similar to how the author understands Misaki. See section What does Tatsuhiko Takimoto Say? 
