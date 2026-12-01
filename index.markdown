@@ -22,7 +22,7 @@ jah499@scarletmail.rutgers.edu \| <a href="https://scholar.google.com/citations?
 
 <b class="entry-title">Fast Sideband Control of a Multimode Cavity Memory with Weak Dispersive Coupling to a Transmon (2026)</b> 
 <br>
-<span class="muted">Jordan Huang, Thomas J. DiNapoli, Gavin Rockwood, Ming Yuan, Prathyankara Narasimhan, Eesh Gupta, Mustafa Bal, Francesco Crisa, Sabrina Garattoni, Yao Lu, Liang Jiang, and Srivatsan Chakram.<a href="https://doi.org/10.1103/t4cv-y398">Physical Review X</a>. <a href="https://physics.aps.org/articles/v19/s29">APS Synopsis</a>. <a href="https://arxiv.org/abs/2503.10623">arXiv:2503.10623</a>.</span>
+<span class="muted">Jordan Huang, Thomas J. DiNapoli, Gavin Rockwood, Ming Yuan, Prathyankara Narasimhan, Eesh Gupta, Mustafa Bal, Francesco Crisa, Sabrina Garattoni, Yao Lu, Liang Jiang, and Srivatsan Chakram. <a href="https://doi.org/10.1103/t4cv-y398">Physical Review X</a>. <a href="https://physics.aps.org/articles/v19/s29">APS Synopsis</a>. <a href="https://arxiv.org/abs/2503.10623">arXiv:2503.10623</a>.</span>
 
 <b class="entry-title">Universal monitored dynamics in multimode bosonic systems (2026)</b> 
 <br>
