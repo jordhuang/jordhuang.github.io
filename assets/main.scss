@@ -238,3 +238,10 @@ html {
 a.footnote {
   text-underline-offset: 1px;
 }
+
+/* Muted text ----------------------------------------------------------- */
+/* In Markdown: put {: .muted} on the line after a paragraph, list or quote,
+   or wrap part of a line in <span class="muted">...</span>. */
+.muted {
+  color: #6b6555;
+}

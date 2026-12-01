@@ -57,6 +57,7 @@
     border: 1px solid $grey-color-light;
     border-radius: 5px;
     text-align: right;
+    z-index: 10; // keep the open menu above page content (e.g. photo gallery)
 
     label[for="nav-trigger"] {
       display: block;
