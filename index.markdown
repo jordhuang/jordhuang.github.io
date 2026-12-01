@@ -26,7 +26,7 @@ jah499@scarletmail.rutgers.edu \| <a href="https://scholar.google.com/citations?
 
 <b class="entry-title">Universal monitored dynamics in multimode bosonic systems (2026)</b> 
 <br>
-<span class="muted">Shivam Patel, Catherine McCarthy, Ahana Chakraborty, Jordan Huang, Thomas J. DiNapoli, Romain Vasseur, Jedediah Pixley, Srivatsan Chakram<a href="https://arxiv.org/abs/2603.13125">arXiv:2603.13125</a>.</span>
+<span class="muted">Shivam Patel, Catherine McCarthy, Ahana Chakraborty, Jordan Huang, Thomas J. DiNapoli, Romain Vasseur, Jedediah Pixley, Srivatsan Chakram. <a href="https://arxiv.org/abs/2603.13125">arXiv:2603.13125</a>.</span>
 
 ## Presentations
 
