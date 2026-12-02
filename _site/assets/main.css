@@ -29,7 +29,7 @@ li > ul, li > ol { margin-bottom: 0; }
 h1, h2, h3, h4, h5, h6 { font-weight: 600; }
 
 /** Links */
-a { color: #111; text-decoration: underline; text-decoration-color: #111; text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+a { color: #111; text-decoration: underline; text-decoration-color: #6b6555; text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
 
 a:visited { color: #111; }
 
