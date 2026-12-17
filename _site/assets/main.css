@@ -39,9 +39,9 @@ a:hover { color: #111; text-decoration-color: #111; }
 
 .social-media-list a:hover .username { text-decoration: underline; }
 
-.site-header a { text-decoration: none; text-decoration-thickness: auto; text-underline-offset: auto; }
+.site-header a { text-decoration-line: none; }
 
-.site-header a:hover { text-decoration: underline; text-decoration-color: currentColor; }
+.site-header a:hover { text-decoration-line: underline; text-decoration-color: #111; }
 
 /** Blockquotes */
 blockquote { border-left: 4px solid #e8e8e8; padding-left: 11.75px; }

@@ -131,15 +131,14 @@ a {
   }
 }
 
-// Header links (site title and nav) keep their original look
+// Header links (site title and nav): no underline until hovered, then the
+// same underline as a hovered text link (1.5px, 3px below, text color)
 .site-header a {
-  text-decoration: none;
-  text-decoration-thickness: auto;
-  text-underline-offset: auto;
+  text-decoration-line: none; // not the shorthand, which would reset the thickness
 
   &:hover {
-    text-decoration: underline;
-    text-decoration-color: currentColor;
+    text-decoration-line: underline;
+    text-decoration-color: $text-color;
   }
 }
 
